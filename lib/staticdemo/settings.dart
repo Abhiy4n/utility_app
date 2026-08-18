@@ -8,7 +8,6 @@ import '../musicplayer/music_player_app.dart';
 import '../providers/database_providers.dart';
 import '../repositories/settings_repository.dart';
 import '../widgets/form_sheet.dart';
-import 'subscription.dart';
 import 'support_me.dart';
 
 const _primary = Color(0xFF2036BD);

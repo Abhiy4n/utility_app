@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../widgets/app_logo.dart';
 import 'app_lock.dart';
 import 'lock_pads.dart';
 
@@ -32,7 +33,7 @@ class _LockScreenState extends State<LockScreen> {
     if (_bioTried || !AppLock.instance.biometricEnabled) return;
     _bioTried = true;
     final ok = await AppLock.instance.authenticateBiometric(
-      reason: 'Unlock Finance Tracker',
+      reason: 'Unlock E wallet',
     );
     if (!mounted) return;
     if (ok) widget.onUnlocked();
@@ -71,15 +72,7 @@ class _LockScreenState extends State<LockScreen> {
           padding: const EdgeInsets.fromLTRB(24, 36, 24, 24),
           child: Column(
             children: [
-              Container(
-                width: 64,
-                height: 64,
-                decoration: BoxDecoration(
-                  color: const Color(0xFFE8EBFF),
-                  borderRadius: BorderRadius.circular(20),
-                ),
-                child: const Icon(Icons.lock_rounded, color: _primary, size: 30),
-              ),
+              const AppLogo(size: 72),
               const SizedBox(height: 18),
               const Text(
                 'Unlock',

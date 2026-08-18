@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="400" viewBox="0 0 512 400" fill="none">
+  <!-- Card stack only — no blue plate -->
+  <g transform="translate(268 214)">
+    <g transform="translate(-36 -38) rotate(-8)">
+      <rect x="-176" y="-108" width="352" height="216" rx="50" fill="#E4EFFF"/>
+    </g>
+    <g transform="translate(-16 -18) rotate(-4)">
+      <rect x="-176" y="-108" width="352" height="216" rx="50" fill="#C8DCFF"/>
+    </g>
+    <g transform="translate(10 12)">
+      <rect x="-176" y="-108" width="352" height="216" rx="50" fill="#2B79F3"/>
+      <rect x="-146" y="-26" width="126" height="16" rx="8" fill="#FFFFFF"/>
+      <rect x="-146" y="8" width="78" height="16" rx="8" fill="#FFFFFF"/>
+      <circle cx="84" cy="56" r="12" fill="#FFFFFF"/>
+      <circle cx="116" cy="56" r="12" fill="#F8D30D"/>
+      <circle cx="148" cy="56" r="12" fill="#64C626"/>
+    </g>
+  </g>
+</svg>

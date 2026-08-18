@@ -110,7 +110,7 @@ class SupportMePage extends StatelessWidget {
                   ),
                   const SizedBox(height: 22),
                   const Text(
-                    "Hey, I'm the developer of this app",
+                    'Hey, I am the developer',
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       color: _onDark,
@@ -123,8 +123,8 @@ class SupportMePage extends StatelessWidget {
                   const SizedBox(height: 10),
                   Text(
                     fromPlus
-                        ? '$feature is a Plus extra. Would be nice if you support me — it helps me keep building this.'
-                        : 'Would be nice if you support me. A small eSewa scan goes a long way.',
+                        ? 'The $feature feature is yet to come, but it would be nice if you support me.'
+                        : 'The feature is yet to come, but it would be nice if you support me.',
                     textAlign: TextAlign.center,
                     style: const TextStyle(
                       color: _muted,

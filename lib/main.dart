@@ -21,6 +21,7 @@ import 'staticdemo/support_me.dart';
 import 'staticdemo/todo.dart';
 import 'staticdemo/wallet.dart';
 import 'utils/formatters.dart';
+import 'widgets/app_logo.dart';
 import 'widgets/empty_activity.dart';
 
 Future<void> main() async {
@@ -123,7 +124,7 @@ class FinanceTrackerApp extends StatelessWidget {
 
       debugShowCheckedModeBanner: false,
 
-      title: 'Finance Tracker',
+      title: 'E wallet',
 
       theme: _lightTheme(),
       themeMode: ThemeMode.light,
@@ -163,8 +164,10 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
   @override
   void initState() {
     super.initState();
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      SupportMe.maybeShowFirstLaunch(context);
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      await Future<void>.delayed(const Duration(milliseconds: 450));
+      if (!mounted) return;
+      await SupportMe.maybeShowFirstLaunch(context);
     });
   }
 
@@ -312,21 +315,33 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
 
                                 children: const [
 
-                                  Text(
+                                  Row(
 
-                                    'My Wallet',
+                                    children: [
 
-                                    style: TextStyle(
+                                      AppLogo(size: 44),
 
-                                      fontSize: 24,
+                                      SizedBox(width: 10),
 
-                                      height: 32 / 24,
+                                      Text(
 
-                                      fontWeight: FontWeight.w600,
+                                        'E wallet',
 
-                                      letterSpacing: -0.24,
+                                        style: TextStyle(
 
-                                    ),
+                                          fontSize: 24,
+
+                                          height: 32 / 24,
+
+                                          fontWeight: FontWeight.w600,
+
+                                          letterSpacing: -0.24,
+
+                                        ),
+
+                                      ),
+
+                                    ],
 
                                   ),
 

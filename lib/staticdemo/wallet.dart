@@ -8,6 +8,7 @@ import '../models/transaction.dart';
 import '../providers/database_providers.dart';
 import '../utils/formatters.dart';
 import '../widgets/app_dropdown_field.dart';
+import '../widgets/app_logo.dart';
 import '../widgets/empty_activity.dart';
 import '../widgets/form_sheet.dart';
 
@@ -33,7 +34,7 @@ class WalletHeader extends StatelessWidget {
       titleSpacing: 20,
       title: const Row(
         children: [
-          _WalletMark(),
+          AppLogo(size: 32),
           SizedBox(width: 10),
           Text(
             'Wallet',
@@ -71,27 +72,6 @@ class WalletHeader extends StatelessWidget {
           ),
         ),
       ],
-    );
-  }
-}
-
-class _WalletMark extends StatelessWidget {
-  const _WalletMark();
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      width: 32,
-      height: 32,
-      decoration: BoxDecoration(
-        color: const Color(0xFFE8EBFF),
-        borderRadius: BorderRadius.circular(10),
-      ),
-      child: const Icon(
-        Icons.account_balance_wallet_rounded,
-        color: _primary,
-        size: 19,
-      ),
     );
   }
 }

@@ -48,7 +48,7 @@ void main() {
 
 
 
-    expect(find.text('My Wallet'), findsOneWidget);
+    expect(find.text('E wallet'), findsOneWidget);
 
     expect(find.text('\$0.00'), findsWidgets);
 

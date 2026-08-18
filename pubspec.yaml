@@ -80,6 +80,7 @@ flutter:
     - Assets/Layer 1.svg
     - Assets/about-our-team.svg
     - Assets/esewa-qr.png
+    - Assets/app-logo.svg
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
